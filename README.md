@@ -2,10 +2,7 @@ Heart Disease Classification Using Machine Learning
 
 Heart Disease Classification using machine learning
 
-Project Overview -Main Proposal
-
-
-
+## Project Overview - Final Version
 This project aims to predict the presence of heart disease using machine learning classification techniques.
 
 
