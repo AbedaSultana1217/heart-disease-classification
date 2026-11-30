@@ -154,3 +154,13 @@ The dataset contains a relatively small number of instances. Some features also 
 
 3\. UCI Machine Learning Repository. Heart Disease Dataset. https://doi.org/10.24432/C52P4X
 
+
+
+\## Research Purpose
+
+
+
+This project is intended for educational and research purposes.
+
+
+
