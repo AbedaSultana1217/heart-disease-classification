@@ -2,7 +2,7 @@ Heart Disease Classification Using Machine Learning
 
 Heart Disease Classification using machine learning
 
-Project Overview
+Project Overview -Main Proposal
 
 
 
